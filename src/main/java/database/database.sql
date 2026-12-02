@@ -59,3 +59,4 @@ INSERT INTO produk (id_kategori, kode_produk, nama_produk, harga, stok) VALUES
 (2, 'MNM001', 'Air Mineral 600ml', 4000, 80),
 (2, 'MNM002', 'Teh Botol', 5000, 60),
 (3, 'ATK001', 'Pulpen', 3000, 50);
+

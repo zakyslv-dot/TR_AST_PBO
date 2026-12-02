@@ -26,3 +26,4 @@ public class Produk {
     public int getStok() { return stok; }
     public void setStok(int stok) { this.stok = stok; }
 }
+

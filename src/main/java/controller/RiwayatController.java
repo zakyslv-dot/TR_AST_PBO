@@ -25,3 +25,4 @@ public class RiwayatController {
         return transaksiDAO.getDetail(idTransaksi);
     }
 }
+

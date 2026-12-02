@@ -34,3 +34,4 @@ public class Transaksi {
     public void setKembalian(BigDecimal kembalian) { this.kembalian = kembalian; }
     public List<DetailTransaksi> getDetail() { return detail; }
 }
+

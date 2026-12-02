@@ -26,3 +26,4 @@ public class DetailTransaksi {
     public void setJumlah(int jumlah) { this.jumlah = jumlah; }
     public BigDecimal getSubtotal() { return hargaSatuan.multiply(BigDecimal.valueOf(jumlah)); }
 }
+

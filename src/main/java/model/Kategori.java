@@ -15,3 +15,4 @@ public class Kategori {
     @Override
     public String toString() { return namaKategori; } // ditampilkan di JComboBox
 }
+

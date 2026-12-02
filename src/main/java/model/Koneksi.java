@@ -13,3 +13,4 @@ public class Koneksi {
         return DriverManager.getConnection(URL, USER, PASSWORD);
     }
 }
+
