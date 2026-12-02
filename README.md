@@ -2,7 +2,7 @@
 
 Aplikasi desktop kasir untuk toko, dibuat dengan **Java Swing**, **JDBC**, dan **MySQL**. Aplikasi mengelola produk, stok, dan transaksi penjualan, lengkap dengan keranjang belanja, perhitungan total dan kembalian, serta riwayat transaksi.
 
-> Tugas Akhir Pemrograman Berorientasi Objek: GUI Swing dan MySQL.
+> Tugas Akhir Ast Pemrograman Berorientasi Objek G: Java Swing dan MySQL.
 
 ## Daftar isi
 
@@ -313,16 +313,12 @@ Buka panel **Riwayat** untuk melihat daftar transaksi. Pilih satu transaksi untu
 
 ## Anggota kelompok
 
-Kelompok: ____
+Kelompok: 1 (Sistem Kasir POS)
 
 | No | Nama | NIM | Tugas |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-
-## Lisensi
-
-Proyek ini dibuat untuk keperluan pembelajaran.
+| 1 |_Farrel Aditya Saputra_|_672025057_|_ _|
+| 2 |_Elbert William Tomasowa_|_672025221_|_ _|
+| 3 |_Kheef Adhinuzacky_|_672025092_|_ _|
+| 4 |_Gunawan Wibi Sono_|_672025100_|__|
+| 5 |_Afrizal Hibran Vareza Durry_|_672025105_|_ _|
