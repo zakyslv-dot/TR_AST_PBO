@@ -112,7 +112,7 @@ erDiagram
 
   users {
     int id_user PK
-    varchar username UK
+    varchar username 
     varchar password
     varchar nama_lengkap
     varchar role
@@ -124,7 +124,7 @@ erDiagram
   produk {
     int id_produk PK
     int id_kategori FK
-    varchar kode_produk UK
+    varchar kode_produk 
     varchar nama_produk
     decimal harga
     int stok
@@ -132,7 +132,7 @@ erDiagram
   transaksi {
     int id_transaksi PK
     int id_user FK
-    varchar no_faktur UK
+    varchar no_faktur 
     datetime tanggal
     decimal total
     decimal bayar
